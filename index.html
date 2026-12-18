@@ -249,6 +249,8 @@ section.tint { background: var(--paper-2); }
 .timeline .where { font-size: 13.5px; color: var(--muted); margin: 0 0 6px; }
 .timeline p { margin: 0; font-size: 15px; }
 .timeline .featured h3 { font-size: 22px; }
+.timeline h3 a { color: inherit; text-decoration: none; }
+.timeline h3 a:hover { color: var(--accent); }
 .slides { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: 13.5px; font-weight: 500; text-decoration: none; border: 1px solid var(--rule); border-radius: 999px; padding: 6px 14px; color: var(--ink); background: var(--paper); }
 .slides:hover { border-color: var(--accent); }
 .block-foot { margin-top: 28px; font-size: 14px; }
@@ -374,9 +376,9 @@ section.tint { background: var(--paper-2); }
       <img class="portrait" src="images/profile.jpg" alt="Portrait of Faizan Ahmad Khattak" width="132" height="132" onerror="this.remove()">
       <h2>Recently</h2>
       <ul>
+        <li><span class="k">Nov 2026 · Blog</span><a href="/posts/fp8-accumulation-deepseek.html">Reproducing DeepSeek-V3's FP8 accumulation problem without a GPU</a></li>
         <li><span class="k">Nov 2026 · Talk</span>Bit-accurate models of NVIDIA Tensor Cores and AMD Matrix Cores at RICAM, Linz. <a href="talks/RICAM.pdf" target="_blank" rel="noopener">Slides</a></li>
         <li><span class="k">2026 · Preprint</span><a href="https://arxiv.org/abs/2609.14845" target="_blank" rel="noopener">Accurate Models of AMD Matrix Cores</a></li>
-        <li><span class="k">2026 · IEEE Trans. Signal Process.</span>Analytic Gram–Schmidt orthogonalisation and QR decomposition for polynomial matrices.</li>
       </ul>
     </aside>
   </div>
@@ -665,10 +667,38 @@ section.tint { background: var(--paper-2); }
   </div>
 </section>
 
-<!-- ================= EXPERIENCE ================= -->
-<section class="block tint" id="experience">
+<!-- ================= WRITING ================= -->
+<section class="block tint" id="writing">
   <div class="wrap">
-    <div class="label reveal"><span class="num">06</span><h2>Experience</h2></div>
+    <div class="label reveal"><span class="num">06</span><h2>Writing</h2><p>Research notes and tutorials from the blog.</p></div>
+    <div class="reveal">
+      <ol class="timeline">
+        <li>
+          <span class="when">24 Nov 2026</span>
+          <div>
+            <h3><a href="/posts/fp8-accumulation-deepseek.html">Reproducing DeepSeek-V3's FP8 Accumulation Problem Without a GPU</a></h3>
+            <p class="where">GPU computing · Mixed precision · Deep learning</p>
+            <p>Using bit-accurate MATLAB models of NVIDIA tensor cores to reproduce DeepSeek-V3's finding that FP8 matrix multiplication on Hopper (H100) GPUs loses accuracy during accumulation, and to test their FP32 promotion fix.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">18 Nov 2026</span>
+          <div>
+            <h3><a href="/posts/matlab-tensor-core.html">Modelling NVIDIA Tensor Cores and AMD Matrix Cores Using MATLAB</a></h3>
+            <p class="where">GPU computing · Numerical linear algebra · MATLAB</p>
+            <p>A practical introduction to the MATLAB Tensor Core toolbox: NVIDIA Tensor Cores, AMD Matrix Cores, floating-point precision and numerical behaviour.</p>
+          </div>
+        </li>
+      </ol>
+      <p class="block-foot"><a href="/blog/">All articles <span class="arrow">→</span></a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="block" id="experience">
+  <div class="wrap">
+    <div class="label reveal"><span class="num">07</span><h2>Experience</h2></div>
     <ol class="timeline reveal">
       <li><span class="when">Present</span><div><h3>Postdoctoral Research Fellow</h3><p class="where">School of Computer Science · University of Leeds</p><p>Numerical features of matrix multipliers and GPU computing.</p></div></li>
       <li><span class="when">Apr 2024</span><div><h3>PhD, Electronic &amp; Electrical Engineering</h3><p class="where">University of Strathclyde</p><p>Polynomial matrix decomposition algorithms and broadband sensor arrays.</p></div></li>
@@ -677,9 +707,9 @@ section.tint { background: var(--paper-2); }
 </section>
 
 <!-- ================= CONTACT ================= -->
-<section class="block" id="contact">
+<section class="block tint" id="contact">
   <div class="wrap">
-    <div class="label reveal"><span class="num">07</span><h2>Contact &amp; profiles</h2><p>School of Computer Science, University of Leeds, United Kingdom.</p></div>
+    <div class="label reveal"><span class="num">08</span><h2>Contact &amp; profiles</h2><p>School of Computer Science, University of Leeds, United Kingdom.</p></div>
     <div class="contact-grid reveal">
       <a href="https://eps.leeds.ac.uk/computing/staff/16559/faizan-ahmad-khattak" target="_blank" rel="noopener"><span><strong>University of Leeds</strong><small>Staff profile &amp; contact details</small></span><span class="arrow">↗</span></a>
       <a href="https://scholar.google.com/citations?user=IlCLGM8AAAAJ&amp;hl=en" target="_blank" rel="noopener"><span><strong>Google Scholar</strong><small>Publications &amp; citations</small></span><span class="arrow">↗</span></a>
